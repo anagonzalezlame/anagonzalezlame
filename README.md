@@ -1,0 +1,34 @@
+# Hi, I'm Ana González Lamé👋
+## Senior Quality Control Analyst | Women Techmakers Ambassador
+
+I specialize in ensuring software quality through deep exploratory testing, functional validation, and rigorous requirement analysis. With over a decade of experience in the tech industry, my core focus is on early defect prevention and delivering robust products within Agile environments.
+
+### 🚀 About Me
+* **Technical Execution:** I design manual test strategies, structure BDD scenarios using Gherkin syntax, and conduct comprehensive API and database validations.
+* **Community Builder:** As a Women Techmakers Ambassador, I actively promote Quality Experience (QX) and advocate for user-centric software development.
+* **Continuous Learning:** I am currently pursuing a Bachelor's degree in Information Technology at UTEC, strengthening my technical foundation by building applications in Java.
+
+---
+
+### 🛠 Tech Stack & Tools
+* **Testing & Management:** Xray, Jira, Test Planning, Exploratory Testing, Bug Hunting.
+* **Technical:** Postman (API Testing), SQL (Complex Queries), Chrome DevTools.
+* **Methodologies:** Scrum, Agile, Behavior-Driven Development (BDD).
+* **Certifications:** ISTQB CTFL, Professional Testing Master, Google Project Management.
+* **Languages:** Spanish (Native), English (C2 Proficiency).
+
+---
+
+### 📂 Featured Work
+
+⭐ [**Quality Engineering Playbook**](https://github.com/anagonzalezlame/quality-engineering-playbook)
+A structured, living guide detailing testing methodologies, documentation standards, test execution strategies, and level management using tools like Xray and BDD frameworks.
+
+---
+
+### 📫 Let's Connect
+* **Personal Website:** [anagonzalez.uy](https://www.anagonzalez.uy)
+* **Interactive CV:** [anagonzalez.cv](https://www.anagonzalez.cv)
+* **LinkedIn:** [linkedin.com/in/tu-usuario-aqui](https://linkedin.com/in/tu-usuario-aqui)
+* **LinkedIn:** [/in/anagonzalezlame/](https://www.linkedin.com/in/anagonzalezlame/)
+* **GitHub:** [@anagonzalezlame](https://github.com/anagonzalezlame)
