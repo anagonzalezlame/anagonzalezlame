@@ -26,6 +26,20 @@ A structured, living guide detailing testing methodologies, documentation standa
 
 ---
 
+### 🎮 Vibecoding
+
+When I'm not deep in test strategy, I like building small, weird things for fun — mostly with AI pairing me through the whole process.
+
+⭐ [**led-projects**](https://github.com/anagonzalezlame/led-projects) — a family of Python scripts that turn a BLE LED panel into a mini command center: AI-generated pixel art, a Gmail/weather notifier, and a Spotify "now playing" display.
+
+🚢 [**yap**](https://github.com/anagonzalezlame/yap) — real-time maritime traffic monitoring over AIS/WebSockets for Montevideo's bay.
+
+🚌 [**NapNav**](https://github.com/anagonzalezlame/NapNav) — the app for never missing your bus stop.
+
+🦜 [**loro**](https://github.com/anagonzalezlame/loro) — a quick-messaging app for families.
+
+---
+
 ### 📫 Let's Connect
 * **Personal Website:** [anagonzalez.uy](https://www.anagonzalez.uy)
 * **Interactive CV:** [anagonzalez.cv](https://www.anagonzalez.cv)
