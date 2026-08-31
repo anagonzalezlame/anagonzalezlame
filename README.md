@@ -43,6 +43,5 @@ When I'm not deep in test strategy, I like building small, weird things for fun 
 ### 📫 Let's Connect
 * **Personal Website:** [anagonzalez.uy](https://www.anagonzalez.uy)
 * **Interactive CV:** [anagonzalez.cv](https://www.anagonzalez.cv)
-* **LinkedIn:** [linkedin.com/in/tu-usuario-aqui](https://linkedin.com/in/tu-usuario-aqui)
 * **LinkedIn:** [/in/anagonzalezlame/](https://www.linkedin.com/in/anagonzalezlame/)
 * **GitHub:** [@anagonzalezlame](https://github.com/anagonzalezlame)
