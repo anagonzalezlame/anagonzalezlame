@@ -19,12 +19,16 @@ I specialize in software quality through deep exploratory testing, functional va
 ⭐ [**Quality Engineering Playbook**](https://github.com/anagonzalezlame/quality-engineering-playbook)
 A structured, living guide covering testing methodologies, documentation standards, test execution strategies, and level management using tools like Xray and BDD frameworks.
 
+🧪 [**PokeAPI QA Automation**](https://github.com/anagonzalezlame/pokeapi-qa-automation)
+API and UI test automation for the public [PokeAPI](https://pokeapi.co) and its website, written as BDD scenarios in Gherkin so anyone on a team can read what is being tested. Built in Java with Cucumber, REST Assured (including JSON Schema contract tests) and Playwright, with 28 scenarios that run on GitHub Actions on every push and every week. It brings the way I design manual test cases (positive and negative paths, contracts, edge cases) into an automated suite.
+
 ---
 
 ### 🛠 Tech Stack & Tools
 * **Testing & Management:** Xray, Jira, Test Planning, Exploratory Testing, Bug Hunting.
 * **Technical:** Postman (API Testing), SQL (Complex Queries), Chrome DevTools.
 * **Methodologies:** Scrum, Agile, Behavior-Driven Development (BDD).
+* **Exploring Automation:** Java, Cucumber, REST Assured, Playwright, GitHub Actions.
 * **Certifications:** ISTQB CTFL, Professional Testing Master, Google Project Management.
 * **Languages:** Spanish (Native), English (C2 Proficiency).
 
