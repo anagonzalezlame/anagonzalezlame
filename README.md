@@ -19,6 +19,9 @@ I specialize in software quality through deep exploratory testing, functional va
 ⭐ [**Quality Engineering Playbook**](https://github.com/anagonzalezlame/quality-engineering-playbook)
 A structured, living guide covering testing methodologies, documentation standards, test execution strategies, and level management using tools like Xray and BDD frameworks.
 
+📋 [**Test Plan Wizard**](https://wiz.anagonzalez.uy) · [repo](https://github.com/anagonzalezlame/test-plan-wizard)
+A step-by-step wizard that turns answers about scope, stakeholders, risks, strategy and resources into a test plan structured after ISO/IEC/IEEE 29119-3 or IEEE 829, ready to copy as Markdown or export as PDF. It includes an interactive 5×5 risk matrix, a completeness check that points to the sections still missing, and works in Spanish and English. Built in React and TypeScript, covered by unit, integration and Playwright end-to-end tests that run on GitHub Actions.
+
 🧪 [**PokeAPI QA Automation**](https://github.com/anagonzalezlame/pokeapi-qa-automation)
 API and UI test automation for the public [PokeAPI](https://pokeapi.co) and its website, written as BDD scenarios in Gherkin so anyone on a team can read what is being tested. Built in Java with Cucumber, REST Assured (including JSON Schema contract tests) and Playwright, with 28 scenarios that run on GitHub Actions on every push and every week. It brings the way I design manual test cases (positive and negative paths, contracts, edge cases) into an automated suite.
 
