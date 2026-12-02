@@ -44,6 +44,8 @@ API and UI test automation for the public [PokeAPI](https://pokeapi.co) and its 
 
 I'm a manual QA at heart, but I like understanding what's on the other side of the systems I test. These are small things I've built for fun, pairing with AI along the way:
 
+🎧 [**Audio twin finder**](https://sonoro.anagonzalez.uy) · [repo](https://github.com/anagonzalezlame/gemelosonoro) — when Spotify Wrapped 2026 introduced audio twins, I built a site to find yours. It reads the Wrapped cards in the browser, matches profiles in Spanish and English, and shares contact details only when both people agree.
+
 🔆 [**led-projects**](https://github.com/anagonzalezlame/led-projects) — Python scripts that turn a BLE LED panel into a mini command center: AI-generated pixel art, a Gmail/weather notifier, and a Spotify "now playing" display.
 
 🚢 [**yap**](https://github.com/anagonzalezlame/yap) — real-time maritime traffic monitoring over AIS/WebSockets for Montevideo's bay.
